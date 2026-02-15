@@ -4,7 +4,7 @@
 A practice project focused on mastering **Power BI fundamentals** and **DAX (Data Analysis Expressions)** by visualizing Korea's import and export trends
 
 ## Dashboard Preview
-![Dashboard Screenshot](image_acd304.png)
+![Dashboard Screenshot](Korea-Trade-Report-Dashboard.png)
 
 ## Key DAX Measures Applied
 I practiced implementing business logic using the following DAX formulas:
